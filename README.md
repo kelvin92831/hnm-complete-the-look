@@ -29,7 +29,7 @@
 ### 1. 取得程式
 
 ```bash
-git clone <本 repo 網址>
+git clone https://github.com/kelvin92831/hnm-complete-the-look.git
 cd hnm-complete-the-look
 ```
 
