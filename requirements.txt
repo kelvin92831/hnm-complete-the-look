@@ -1,0 +1,5 @@
+# 穿搭補完原型（Part II(D)）需要的套件；Python 3.10 以上
+numpy>=1.24
+faiss-cpu>=1.7.4
+pandas>=1.5
+gradio>=4.0

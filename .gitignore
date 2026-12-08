@@ -1,0 +1,8 @@
+# 資料集（約 1.3 GB，請用 download_data.py 下載）與索引快取
+data/
+# 虛擬環境
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
